@@ -1,0 +1,1 @@
+Before eid we wre getting arrange first meeting agenda.
