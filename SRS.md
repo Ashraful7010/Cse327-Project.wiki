@@ -4,10 +4,10 @@ Welcome to the Cse327-Project wiki!
 
                                                        Software Requirements Specification
                                                                        For
-                                              Learning Management System(LMS)
-   Prepared by Md Ashraful Alam, Jubayer Ahmed, Md  Ariful Islam,  Shah Munemu Islam                                                    
+                                                       Learning Management System(LMS)
+                         Prepared by Md Ashraful Alam, Jubayer Ahmed, Md  Ariful Islam,  Shah Munemu Islam                                                    
                                                        North South University
-                                           Computer Science and Engineering Dhaka,
+                                                 Computer Science and Engineering Dhaka,
                                                           July 27, 2020
 
 
@@ -57,26 +57,33 @@ Revision	Date	Author(s)	Description
 
 1. Introduction
 Learning Management System manages(LMS), tracks and reports on interaction between the learner and the content and learner and the instructor. Perform registration, track learner progress, record test score, and indicate course completions, and finally allow instructor to assess the performance of the learner.  In recent days online web application has acquired a lot of popularity, this document describes the structural properties and software requirements of the Learning Management System. This web application is very important for our education system.
+
 1.1 Purpose
-In an era known as the society of technology and knowledge, where lifelong learning is a way of life, it is important that educational institutions have as a priority the goal of finding effective ways of providing new learning opportunities according to their environment, student characteristics, teacher training, economic crisis and advancing technology in an effort to make learning more efficient, equitable and innovative in higher education. The purpose of this web application is to make the functional and non-functional requirements of the Online Education System easy to comprehend. There admin can assign a teacher for a particular section and students can join a section and do class in different time. Teacher can take exam through online, set the particular time for the exam and also do announcement for students. Students can latest update on the system. It also serves the purpose of making the functionality clear to end users. This project is a contribution from Admin side by which it becomes possible that our learning management system that can help student in a much better way. 
+In an era known as the society of technology and knowledge, where lifelong learning is a way of life, it is important that educational institutions have as a priority the goal of finding effective ways of providing new learning opportunities according to their environment, student characteristics, teacher training, economic crisis and advancing technology in an effort to make learning more efficient, equitable and innovative in higher education. The purpose of this web application is to make the functional and non-functional requirements of the Online Education System easy to comprehend. There admin can assign a teacher for a particular section and students can join a section and do class in different time. Teacher can take exam through online, set the particular time for the exam and also do announcement for students. Students can latest update on the system. It also serves the purpose of making the functionality clear to end users. This project is a contribution from Admin side by which it becomes possible that our learning management system that can help student in a much better way.
+ 
 1.2 Intended Audience
 •	Developers
 •	Project testers
 •	 Users(Students and teachers)
+
 1.3 Intended Use
 As in once it is completed, it can be used for online education. It would be really beneficial for large amount of people. It is also intended towards other developers as well as testers to come in and join in to make the system even better. Admin and developers can use the system to and manage the functions.  Students can view profile, join a class and admin do assign a teachers for  the particular section.
 
 
 Developers: Developers is a sector who can review project’s capabilities and more easily understand where their efforts should be targeted to improve or add more features to it such as design and code the application which sets the guidelines for future development of the system.
+
 Project Testers: Here the project testers can use this document as a base for their testing strategy as some bugs are easier to find using a requirements document. This way testing becomes more methodically organized.
- Users: In this functions users of this application who wish to read about what this project can do. Basically here students and teachers are main functions and admin can manage then for different purpose.
+
+Users: In this functions users of this application who wish to read about what this project can do. Basically here students and teachers are main functions and admin can manage then for different purpose.
 
 1.4 Product Scope
  We are building this system to help students. We will keep some dynamic features that will grab users to use our website & it can be also very helpful. From the user point of view, it has 3 types of user. Admin, teacher and student. They have different type of capabilities. Admin can control all of teachers and student activity, their schedule, allow to add/remove and monitoring. Teachers have also some facilities to monitor student, give announcement, exam schedule, course materials and student can read all of this.
+
 1.5 Risk Definitions
 The possible risks that could be considered from this project is if there is some weak connection between the database and the system, it might result in connection loss, leading the system to miss out on details. There will another function that student can only view their own profile but can’t see the others. There is another possible risks that if there are two students in same parents they can’t enroll with same number.
 
 2. Overall Description
+
 2.1 User classes and characteristics
  LMS(Learning Management System) application is online platform for learning and habituate to online all of our education system. This application offers an alternative learning methodology that makes education easy and more comfortable. This is a virtual platform where Teachers and students can be in here together at a time. It has 3 kinds of view. Admin, Teacher and Student view. They have different window and accessing constraint.
 	Principle
@@ -117,6 +124,7 @@ countries because of poor ICT infrastructure and other socioeconomic reasons.
 Although e-learning in  the  universities and educational institutes of the  developed 
 countries are getting popularity day by day, it is still a dream for the less developed 
 countries because of poor ICT infrastructure and other socioeconomic reasons.
+
 2.5 Assumptions
 
 ‘’Will online learning transform education and the traditional academy?’’ The bottom line is that we need new values to support new learners. In fact, the growing complexity of the modern world cannot be ignored.
