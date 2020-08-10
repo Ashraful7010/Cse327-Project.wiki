@@ -131,30 +131,33 @@ countries because of poor ICT infrastructure and other socioeconomic reasons.
 •	There are substantial gaps in e-learning research, particularly at the institutional and system-wide level.
 •	Both e-learning research and practice face inherent challenges. We need to fully understand the benefits and limitations of implementing e-learning, in relation to costs and learning effectiveness, and the potential impact on access and the ability to improve
 
-3.1 functional requirements
-1. Validity check on inputs and showing error message.
-2. Error handling and recovery.
-3. Effect of parameters.
-4. Input/output sequences.
-5. Formulas for input output conversion.
-6. Time function.
-7. Showing notification.
-8. Login and logout.
-9. Role for users.
-10. Dashboard for super user.
-11. Proper use of middleware.
-12. Login password verification.
-13. Create, edit and update information.
-14. Clickable buttons.
-15. File upload features.
-16. Online exam feature.
-17. Event calendar feature.
 
-3.2 Non-functional requirements
-1. Database normalization.
-2. Reduce redundancy.
-3. User friendly frontend.
-4. Basic security.
+**3.1 functional requirements **
+# Users: there will be three types of role student, teacher, principal as SuperAdmin.
+
+**Dashboard: **There will be a tab dashboard tab available for SuperAdmin. In that dashboard SuperAdmin will manages teacher student, class Admin and new request for joining. By managing I meant create, edit and delete, assigning teacher and student to class.
+
+# Event Calendar & class routine: there will be event calendar for the entire school. The principal will have the create and edit and delete event access to the event calendar &class routine only. But the entire school will able to view the event calendar and the specific class student will able to view to routine for the class.
+
+**Announcement & Assignment:** Inside a certain class teacher will able create Announcement for the student of that class and also on the Assignment teacher will able to upload a file.
+
+# Class material: Teacher will able to upload lecture video, audio, image, file etc on class lecture section on a regular basis with lecture no. student will have only view access.
+
+# Event calendar: there will be event calendar specific for the class which will have the teacher access for event creating. In this event calendar event will be specified for that class only.
+
+# Exam: teacher will able to create a question as creative, multiple, short and poll question by an exam name as date. When the time comes teacher will be able to start the exam and student will able to give the exam. During starting exam teacher had to set exam end time. And on that time exam will be finished. Exam page will be reloading and student will not have access on exam.
+
+# Exam marks: After the exam finished teacher will be able to view the script for the specific student and give marks. And student will able to see their marks.
+
+# Profile: every user will have their own profile page. Student teacher role student class list will be shown on their also.
+
+**3.2 Non-functional requirements **
+
+In order to assess the performance of a system the following must be clearly specified:
+1.The database should be normalization. and the database design shouldn’t be complex.
+2. the project frontend should be user friendly and easily customizable.
+3. the project reload response time should 0.1 second.
+
 
 
 
