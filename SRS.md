@@ -132,26 +132,27 @@ countries because of poor ICT infrastructure and other socioeconomic reasons.
 •	Both e-learning research and practice face inherent challenges. We need to fully understand the benefits and limitations of implementing e-learning, in relation to costs and learning effectiveness, and the potential impact on access and the ability to improve
 
 
-**3.1 functional requirements **
-# Users: there will be three types of role student, teacher, principal as SuperAdmin.
+3.1 functional requirements 
 
-**Dashboard: **There will be a tab dashboard tab available for SuperAdmin. In that dashboard SuperAdmin will manages teacher student, class Admin and new request for joining. By managing I meant create, edit and delete, assigning teacher and student to class.
+Users: there will be three types of role student, teacher, principal as SuperAdmin.
 
-# Event Calendar & class routine: there will be event calendar for the entire school. The principal will have the create and edit and delete event access to the event calendar &class routine only. But the entire school will able to view the event calendar and the specific class student will able to view to routine for the class.
+Dashboard: There will be a tab dashboard tab available for SuperAdmin. In that dashboard SuperAdmin will manages teacher student, class Admin and new request for joining. By managing I meant create, edit and delete, assigning teacher and student to class.
 
-**Announcement & Assignment:** Inside a certain class teacher will able create Announcement for the student of that class and also on the Assignment teacher will able to upload a file.
+Event Calendar & class routine: there will be event calendar for the entire school. The principal will have the create and edit and delete event access to the event calendar &class routine only. But the entire school will able to view the event calendar and the specific class student will able to view to routine for the class.
 
-# Class material: Teacher will able to upload lecture video, audio, image, file etc on class lecture section on a regular basis with lecture no. student will have only view access.
+Announcement & Assignment: Inside a certain class teacher will able create Announcement for the student of that class and also on the Assignment teacher will able to upload a file.
 
-# Event calendar: there will be event calendar specific for the class which will have the teacher access for event creating. In this event calendar event will be specified for that class only.
+ Class material: Teacher will able to upload lecture video, audio, image, file etc on class lecture section on a regular basis with lecture no. student will have only view access.
 
-# Exam: teacher will able to create a question as creative, multiple, short and poll question by an exam name as date. When the time comes teacher will be able to start the exam and student will able to give the exam. During starting exam teacher had to set exam end time. And on that time exam will be finished. Exam page will be reloading and student will not have access on exam.
+Event calendar: there will be event calendar specific for the class which will have the teacher access for event creating. In this event calendar event will be specified for that class only.
 
-# Exam marks: After the exam finished teacher will be able to view the script for the specific student and give marks. And student will able to see their marks.
+ Exam: teacher will able to create a question as creative, multiple, short and poll question by an exam name as date. When the time comes teacher will be able to start the exam and student will able to give the exam. During starting exam teacher had to set exam end time. And on that time exam will be finished. Exam page will be reloading and student will not have access on exam.
 
-# Profile: every user will have their own profile page. Student teacher role student class list will be shown on their also.
+ Exam marks: After the exam finished teacher will be able to view the script for the specific student and give marks. And student will able to see their marks.
 
-**3.2 Non-functional requirements **
+ Profile: every user will have their own profile page. Student teacher role student class list will be shown on their also.
+
+3.2 Non-functional requirements 
 
 In order to assess the performance of a system the following must be clearly specified:
 1.The database should be normalization. and the database design shouldn’t be complex.
