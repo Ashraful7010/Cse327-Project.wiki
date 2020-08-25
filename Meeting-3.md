@@ -1,4 +1,4 @@
-1. CSE 327 Meeting Minutes 3, 17th August 2020
+ CSE 327 Meeting Minutes 3, 17th August 2020
 
 **# Opening**
 
